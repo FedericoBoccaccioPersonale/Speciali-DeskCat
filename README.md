@@ -1,0 +1,2 @@
+# Speciali-DeskCat
+Virtual pet
